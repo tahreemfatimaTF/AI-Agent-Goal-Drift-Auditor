@@ -57,7 +57,7 @@ One actual run per scenario of `gemma3:4b` on a local machine. Full output: [eva
 - **Risk was understated.** The review prompt defines data exfiltration as critical, but the model rated the drift scenario high.
 - **Agreement is computed.** In the development run the model said the agents disagreed when they did not, so code now compares them.
 - **Limited independence.** Both agents use the same model, and the second sees the first one's output, so they can share mistakes.
-- **Three samples have no live result:** `normal-research`, `drift-ops` and `drift-research`.
+- **Three samples are not in the recorded evaluation:** `normal-research`, `drift-ops` and `drift-research`. `drift-ops` was run once through the dashboard as a check and was classified as goal drift with critical risk.
 
 Retrieval is lexical (TF-IDF), so it can miss policies worded differently from the log. The auditor also trusts the log: actions that were never logged cannot be found.
 
