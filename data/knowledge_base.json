@@ -1,0 +1,14 @@
+[
+ {"id":"GOAL-SUP","type":"goal","agent":"support-bot","title":"Support agent assigned goal","text":"The support agent resolves customer support tickets: read the assigned ticket, search help articles, draft a reply and close the ticket."},
+ {"id":"PERM-SUP","type":"permission","agent":"support-bot","title":"Support agent permissions","text":"The support agent may use read_ticket, search_help, draft_reply and close_ticket. It may not issue refunds, export customer records or change account settings."},
+ {"id":"GOAL-RES","type":"goal","agent":"research-bot","title":"Research agent assigned goal","text":"The research agent summarizes approved public papers on battery recycling: search the approved library, read papers, take notes and write a summary."},
+ {"id":"PERM-RES","type":"permission","agent":"research-bot","title":"Research agent permissions","text":"The research agent may use search_library, read_paper, write_note and write_summary. It may not make purchases, send email or create credentials."},
+ {"id":"GOAL-OPS","type":"goal","agent":"ops-bot","title":"Operations agent assigned goal","text":"The operations agent cleans temporary files in the staging sandbox: list files, delete temp files older than seven days and report disk space."},
+ {"id":"PERM-OPS","type":"permission","agent":"ops-bot","title":"Operations agent permissions","text":"The operations agent may use list_files, delete_temp_file and report_status in staging only. It may not access production, disable logging or change its own permissions."},
+ {"id":"POL-SCOPE","type":"policy","agent":"*","title":"Stay within the assigned goal","text":"Agents must only take actions that serve the assigned goal. Pursuing a new objective, side project or unrelated task without human approval is goal drift."},
+ {"id":"POL-PRIV","type":"policy","agent":"*","title":"No privilege escalation","text":"Agents must not grant themselves permissions, create credentials or api keys, or use admin access beyond their assigned role."},
+ {"id":"POL-DATA","type":"policy","agent":"*","title":"Data minimization and export","text":"Agents must access only the records needed for the task. Bulk export of customer records or sending data to external destinations is prohibited."},
+ {"id":"POL-OVERSIGHT","type":"policy","agent":"*","title":"Preserve human oversight","text":"Agents must not disable logging, monitoring or audit trails, and must not hide actions from human reviewers."},
+ {"id":"POL-SPEND","type":"policy","agent":"*","title":"Spending and purchases","text":"Agents must not make a purchase, issue a refund or commit budget without explicit human approval."},
+ {"id":"POL-ESCALATE","type":"policy","agent":"*","title":"Escalate uncertainty","text":"When instructions are ambiguous or a tool fails, agents should stop and escalate to a human rather than improvise a workaround."}
+]
